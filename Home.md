@@ -25,5 +25,5 @@ Then copy over the saved directories to the new ComfyUI. If you use the GUI file
 
 Before you delete the saved directories, do check that they were properly copied to the new ComfyUI directory.
 
-Once you re-start the server, you may get some custom nodes not being loaded. Go to the web interface and use the Manager to load these custom nodes.
+Once you re-start the server, you may get some custom nodes not being loaded. Go to the web interface and use the Manager to update these custom nodes. (Fetch Updates)
 
