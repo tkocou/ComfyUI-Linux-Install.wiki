@@ -2,7 +2,7 @@ Welcome to the ComfyUI-Linux-Install wiki!
 
 ## Troubleshooting:
 
-If the terminal windows starts showing errors while bringing up ComfyUI, create a new directory folder in your home directory. Then copy or move the following old directories to the new directory:
+If the terminal windows starts showing errors while bringing up ComfyUI, create a new directory folder in your home directory. Then copy or move the following old directories to the new ComfyUI directory:
 
 >   ComfyUI/custom_nodes
 
