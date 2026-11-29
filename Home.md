@@ -18,6 +18,8 @@ Then create a new ComfyUI directory folder in your home directory by running the
 
 >   ComfyUI.old/webui.sh
 
+>   ComfyUI.old/extra_model_paths.yaml  << only if your models do not reside in the ComfyUI/models directory
+
 > and any other customized sub-directories within ComfyUI.old
 
 
